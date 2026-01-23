@@ -25,7 +25,7 @@ SECRET_KEY = 'django-insecure-td^7ej87a^l7*zqystwupmor)+^e+c*o%p$h_d#t+iy_yd9^m@
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = ['ashok-first-django-env.eba-kyjb8229.eu-north-1.elasticbeanstalk.com']
+ALLOWED_HOSTS = []
 
 
 # Application definition
